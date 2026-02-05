@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Text Animation</title>
+
+<style>
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Text */
+.text {
+    font-size: 32px;
+    font-weight: bold;
+    color: red;
+
+    animation: blink 5s infinite;
+}
+
+/* Animation */
+@keyframes blink {
+    0% {
+        opacity: 1;
+        color: red;
+    }
+
+    50% {
+        opacity: 0.5;
+        color: orange;
+    }
+
+    100% {
+        opacity: 1;
+        color: green;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="text">Processing...</div>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+<script>
+  let promise=new Promise((resolve,reject)=>{
+    let conf=confirm("Are You Sure?");
+    if(conf)
+    {
+      resolve("Data Fetched Successfully");
+    }
+    else
+    {
+      reject("Data Rejected");
+    }
+  })
+
+  promise.then(console.log)
+  .catch(console.log);
+</script>

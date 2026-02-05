@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Animation Properties Demo</title>
+
+<style>
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Box */
+.box {
+    width: 100px;
+    height: 100px;
+    background: orange;
+
+    animation-name: move;
+    animation-duration: 2s;
+
+    animation-iteration-count: 3;     /* Iteration */
+    animation-delay: 3s;             /* Delay */
+    animation-timing-function: ease; /* Timing */
+    animation-fill-mode: forwards;  /* Fill */
+    animation-play-state: running;  /* Play */
+}
+
+/* Animation */
+@keyframes move {
+    from {
+        margin-left: 0;
+    }
+
+    to {
+        margin-left: 200px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box"></div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+
+<script>
+  async function order(){
+        setTimeout(() => {
+             return "Order processed";   
+        }, 2000);
+       
+   }
+
+   async function payment(){
+       
+        return "Payment processed";   
+        
+   }
+
+   async function processOrder(){
+    try {
+        let orderResult = await order();
+        console.log(orderResult);
+
+        let paymentResult = await payment();
+        console.log(paymentResult);
+    } catch (error) {
+        console.log("Error processing order or payment:", error);
+   }
+}
+
+processOrder();
+
+
+</script>

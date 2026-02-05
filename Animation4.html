@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Progress Bar Animation</title>
+
+<style>
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Progress container */
+.progress {
+    width: 300px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress bar */
+.bar {
+    height: 100%;
+    width: 0%;
+    background: green;
+
+    animation: loading 3s alternate;
+}
+
+/* Animation */
+@keyframes loading {
+    0% {
+        width: 0%;
+    }
+
+    50% {
+        width: 50%;
+         background: red;
+    }
+
+    100% {
+        width: 100%;
+         background: blue;
+
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="progress">
+    <div class="bar"></div>
+</div>
+
+</body>
+</html>
